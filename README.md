@@ -1,4 +1,10 @@
 # Bioprocess Digital Twin Demo (Synthetic)
+## Highlights
+
+- End-to-end perfusion bioprocess analysis pipeline
+- Growth and death rate estimation from time-series data
+- Synthetic dataset generation (no proprietary data)
+- Machine learning model predicting productivity metrics
 
 Public GitHub-ready demo showing an end-to-end **perfusion data pipeline**:
 - parsing a wide, irregularly-sampled dataset

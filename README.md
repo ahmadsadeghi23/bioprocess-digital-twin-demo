@@ -1,10 +1,16 @@
 # Bioprocess Digital Twin Demo (Synthetic)
-## Highlights
 
-- End-to-end perfusion bioprocess analysis pipeline
-- Growth and death rate estimation from time-series data
-- Synthetic dataset generation (no proprietary data)
-- Machine learning model predicting productivity metrics
+## Highlights
+- End-to-end **perfusion bioprocess analysis pipeline** built in Python
+- Robust estimation of **cell growth and death rates** from noisy, irregularly sampled time-series data
+- **Metabolite screening and kinetic analysis**:
+  - Quantifies consumption and production kinetics
+  - Screens metabolites for associations with growth, death, and productivity metrics
+  - Supports lagged correlation analysis to capture delayed biological effects
+- Feature extraction for **process performance and CQA-related metrics** (e.g. productivity proxies)
+- Fully **synthetic dataset generation** to enable reproducibility without proprietary data
+- **Machine learning model** demonstrating prediction of performance metrics from process and kinetic features
+- Modular, extensible design suitable for digital twin and process modeling applications
 
 Public GitHub-ready demo showing an end-to-end **perfusion data pipeline**:
 - parsing a wide, irregularly-sampled dataset
